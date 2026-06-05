@@ -1,110 +1,134 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Hi%20I'm%20Lithish%20👋&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MERN%20Stack%20%7C%20Problem%20Solver&descAlignY=58&descSize=18&descColor=a78bfa" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C47FF,100:00D9A5&height=180&section=header&text=Lithish%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MERN%20Stack%20%7C%20Problem%20Solver&descAlignY=58&descSize=16&descColor=e0d8ff" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Scalable+Web+Applications+🚀;Software+Development+Engineer;Backend+Developer;Clean+%26+Efficient+Code+Writer;Open+to+Internships+%26+SDE+Roles)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Mono&weight=500&size=18&pause=1000&color=6C47FF&center=true&vCenter=true&width=600&lines=Building+Production-Ready+Web+Apps+%F0%9F%9A%80;MERN+Stack+%7C+AI+Integration+%7C+REST+APIs;Open+to+SDE+Internships+%26+Entry-Level+Roles)](https://git.io/typing-svg)
+
+<a href="https://linkedin.com/in/lithishkumar779"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:lithishkumar779@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/Lithish779"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<img src="https://img.shields.io/badge/Status-Open%20to%20Work-00D9A5?style=for-the-badge&logoColor=white" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## `$ whoami`
 
-- 🎓 B.Tech CSE Student
-- 💻 Strong in JavaScript, C++, and Full-Stack Development
-- 🌱 Currently improving DSA and Backend Architecture
-- 🎯 Target: Software Engineer / Full-Stack Developer
-- 🤝 Open to Internships and Entry-Level Opportunities
-
----
-
-## 🛠️ Tech Stack
-
-**Languages:**
-<p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
-
-**Frontend:**
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-</p>
-
-**Backend:**
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-</p>
-
-**Database:**
-<p align="left">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-
-**Tools:**
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" />
-</p>
+```txt
+Name    : Lithish Kumar
+Role    : Full-Stack Developer (MERN Stack)
+Degree  : B.Tech — Computer Science & Engineering
+Focus   : Scalable Backends · Clean UI · AI Integration
+Goal    : SDE Internship / Entry-Level Software Engineer Role
+Status  : ✅ Open to Opportunities
+```
 
 ---
 
-## 📌 Featured Projects
+## 🛠 Tech Stack
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+
+**Database**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Tools & Deployment**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
 
 ### 🛒 MarketZen — AI-Powered E-Commerce Platform
 > *Shop Smarter. Live Calmer.*
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-brightgreen?style=for-the-badge&logo=vercel)](https://ecommerce-taupe-omega-29.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/🌐%20Live%20Demo-Visit%20Site-6C47FF?style=for-the-badge)](https://ecommerce-taupe-omega-29.vercel.app/)
+![MERN](https://img.shields.io/badge/Stack-MERN-00D9A5?style=flat-square)
+![JWT](https://img.shields.io/badge/Auth-JWT-6C47FF?style=flat-square)
+![Gemini AI](https://img.shields.io/badge/AI-Gemini-FF6C37?style=flat-square)
 
-> MERN Stack · JWT Auth · Gemini AI · REST APIs · Vercel & Render
+Full-stack e-commerce platform with AI-powered features, secure authentication, and a complete shopping experience — from browsing to checkout.
 
-- 🔐 Secure JWT-based authentication & protected routes
-- 🤖 AI-powered features using Google Gemini AI
+**Key Features:**
+- 🔐 JWT-based authentication with protected routes
+- 🤖 Google Gemini AI integration for smart features
 - 🛍️ Full cart, checkout & order management system
 - ⚡ Optimized MongoDB queries for fast performance
 - 📱 Fully responsive UI built with Tailwind CSS
-
-### 🏥 Patient Monitoring Dashboard
-> Real-time · REST APIs · Responsive UI
-
-- 📡 Real-time patient data monitoring system
-- 🔒 Secure backend with Express.js REST APIs
-- 🖥️ Clean, responsive dashboard interface
+- 🚀 Deployed on Vercel (frontend) + Render (backend)
 
 ---
 
-## 🎯 Current Focus
+### 🏥 Patient Monitoring Dashboard
+> *Real-time · Secure · Responsive*
+
+Secure real-time dashboard for monitoring patient vitals and health data, featuring clean REST APIs and role-based access control.
+
+**Key Features:**
+- 📡 Real-time patient data monitoring
+- 🔒 Secure Express.js REST API backend
+- 🖥️ Clean, responsive dashboard UI
+- 🛡️ Authentication & role-based access
+
+---
+
+## 📈 Currently Leveling Up
 
 | Area | Status |
 |------|--------|
-| 🧠 Advanced DSA | 🔄 In Progress |
-| 🏗️ System Design Basics | 🔄 In Progress |
-| 🚀 Production-ready Full-Stack Apps | 🔄 Building |
+| 🧠 Advanced DSA — Trees, Graphs, Dynamic Programming | 🔄 In Progress |
+| 🏗️ System Design Fundamentals | 🔄 In Progress |
+| 🚀 Production-Ready Full-Stack Architecture | 🔄 Building |
 
 ---
 
-## 📫 Connect With Me
+## 📊 GitHub Stats
 
-<p align="left">
-  <a href="mailto:lithishkumar779@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/lithishkumar779">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Lithish779">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
-<img src="https://komarev.com/ghpvc/?username=Lithish779&color=blue" alt="Profile views" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Lithish779&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C47FF&icon_color=00D9A5&text_color=ffffff" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lithish779&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C47FF&text_color=ffffff" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💬 Let's Connect
+
+*I'm actively looking for SDE internships and entry-level roles. If you're hiring or know someone who is — let's talk!*
+
+<a href="mailto:lithishkumar779@gmail.com"><img src="https://img.shields.io/badge/Reach%20Out-lithishkumar779%40gmail.com-6C47FF?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Lithish779&color=6C47FF&style=flat-square" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9A5,100:6C47FF&height=100&section=footer" />
+
+</div>
