@@ -97,29 +97,39 @@ Status  : ✅ Open to Opportunities
 ![MERN](https://img.shields.io/badge/Stack-MERN-00D9A5?style=flat-square)
 ![JWT](https://img.shields.io/badge/Auth-JWT-6C47FF?style=flat-square)
 ![Gemini AI](https://img.shields.io/badge/AI-Gemini-FF6C37?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-Full-stack e-commerce platform with AI-powered features, secure authentication, and a complete shopping experience — from browsing to checkout.
+Full-stack MERN e-commerce platform with 10+ core features — catalogue, cart, checkout, order management and Razorpay payments — powered by an AI layer built on RAG.
 
 **Key Features:**
-- 🔐 JWT-based authentication with protected routes
-- 🤖 Google Gemini AI integration for smart features
-- 🛍️ Full cart, checkout & order management system
-- ⚡ Optimized MongoDB queries for fast performance
-- 📱 Fully responsive UI built with Tailwind CSS
-- 🚀 Deployed on Vercel (frontend) + Render (backend)
+- 🔎 RAG using Gemini embeddings and MongoDB Atlas Vector Search over 500 products, with ~150 ms average search response time
+- 🤖 LLM-powered chatbot with multi-turn context handling and hallucination prevention
+- ✨ 4 AI features: skin analysis, routine generation, shade matching and review summarization
+- 🔐 20+ REST API endpoints secured with JWT authentication, bcrypt hashing and role-based middleware
+- 🐳 Containerized with Docker, with Vercel and Render deployments automated via GitHub Actions CI/CD
+
+**Tech Stack:** React 19 · Node.js · Express.js · MongoDB · RAG · LLM · JWT · REST APIs · Google Gemini API
 
 ---
 
-### 🏥 Patient Monitoring Dashboard
-> *Real-time · Secure · Responsive*
+### 💼 FreelanceCo — Scalable Freelancing Platform
+> *Real-time chat · Escrow payments · Multi-role workflows*
 
-Secure real-time dashboard for monitoring patient vitals and health data, featuring clean REST APIs and role-based access control.
+![Node.js](https://img.shields.io/badge/Backend-Node.js-339933?style=flat-square)
+![Redis](https://img.shields.io/badge/Cache-Redis-DC382D?style=flat-square)
+![Socket.io](https://img.shields.io/badge/Realtime-Socket.io-010101?style=flat-square)
+![JWT](https://img.shields.io/badge/Auth-JWT_+_RBAC-6C47FF?style=flat-square)
+
+Backend system for a freelancing marketplace supporting real-time chat, escrow payments and multi-role workflows, handling 50–100 concurrent users in test scenarios with stable request processing.
 
 **Key Features:**
-- 📡 Real-time patient data monitoring
-- 🔒 Secure Express.js REST API backend
-- 🖥️ Clean, responsive dashboard UI
-- 🛡️ Authentication & role-based access
+- 🏗️ Modular architecture using controllers, services and middleware, with JWT authentication and RBAC
+- ⚡ Redis caching and rate limiting (100 req/min/IP) to reduce repeated database hits and speed up frequently accessed APIs
+- 🗃️ MongoDB queries optimized with indexing and pagination for 1k+ records
+- 💬 Real-time chat with Socket.io and Razorpay payment integration
+- 🚀 Deployed on Vercel (frontend) + Render (backend) with a CI/CD pipeline for automated builds and updates
+
+**Tech Stack:** Node.js · Express.js · MongoDB · Redis · React · Socket.io · Razorpay · Google Gemini AI · Vercel · Render
 
 ---
 
